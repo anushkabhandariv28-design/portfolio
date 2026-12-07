@@ -1,0 +1,16 @@
+/* Self-hosted typefaces (SIL Open Font License, see ../fonts/OFL.txt). No external requests.
+   Angels: the halftone display face from the printed portfolio — headlines only (it is supplied by the
+   site owner and is NOT open-source: check its licence covers web use before going public).
+   Michroma: buttons and small display labels.  Body text asks for Candara (as in the printed
+   portfolio); Candara cannot be bundled, so devices without it get Alegreya Sans, a close humanist match.
+   IM Fell English: italic numerals and accents.  Courier Prime: the printed ticket and small print. */
+@font-face{font-family:"Angels";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/angels-regular.woff2) format("woff2")}
+@font-face{font-family:"Michroma";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/michroma-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/alegreya-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/alegreya-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/alegreya-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-style:normal;font-weight:800;font-display:swap;src:url(../fonts/alegreya-sans-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Courier Prime";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/courier-prime-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Courier Prime";font-style:normal;font-weight:700;font-display:swap;src:url(../fonts/courier-prime-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/im-fell-english-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IM Fell English";font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/im-fell-english-latin-400-italic.woff2) format("woff2")}

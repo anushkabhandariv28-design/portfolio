@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Anushka Bhandari — Make Your Next Bet</title>
+<meta name="description" content="Anushka Bhandari — Knitwear Design Portfolio 2026. Meet Jack, place your bets and deal through five projects.">
+<meta name="theme-color" content="#f4f0e6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='1' width='22' height='30' rx='3' fill='%23fff' stroke='%23c01e25' stroke-width='2'/%3E%3Cpath d='M16 25c-6-4.6-7.5-7.3-7.5-9.8a3.8 3.8 0 0 1 7.5-1 3.8 3.8 0 0 1 7.5 1c0 2.500-1.500 5.200-7.500 9.800z' fill='%23c01e25'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-scene="landing">
+
+<!-- SITE HEADER — every link is a plain #hash anchor; js/app.js routes them to scenes -->
+<header id="hud" class="site-head">
+  <a class="brand" href="#home" aria-label="Anushka Bhandari — home">
+    <span class="brand-card" aria-hidden="true">J<b>♥</b></span>
+    <span class="brand-txt"><b>Anushka Bhandari</b></span>
+  </a>
+  <nav id="siteNav" class="site-nav" aria-label="Primary">
+    <a class="nl" href="#home" data-scenes="landing card"><i>01</i>Home</a>
+    <a class="nl" href="#about" data-scenes="about"><i>02</i>About</a>
+    <div class="nav-work">
+      <a class="nl" href="#work" data-scenes="table viewer"><i>03</i>Work</a>
+      <div class="nav-drop" id="hudProjects" aria-label="Projects"></div>
+    </div>
+    <a class="nl" href="#contact" data-scenes="over cash"><i>04</i>Contact</a>
+    <div class="nav-extra">
+      <a href="tel:+918779676887" data-copy="+91 87796 76887">+91 87796 76887</a>
+      <a class="js-hire" href="mailto:anushka.bhandariv28@gmail.com?subject=Let%27s%20work%20together">anushka.bhandariv28@gmail.com</a>
+      <a href="https://www.behance.net/anushkabhandarii" target="_blank" rel="noopener">Behance ↗</a>
+    </div>
+  </nav>
+  <div class="head-tools">
+    <div class="head-info">
+      <a class="js-hire" href="mailto:anushka.bhandariv28@gmail.com">anushka.bhandariv28@gmail.com</a>
+    </div>
+    <button class="hud-btn snd" id="btnSound" aria-pressed="true" aria-label="Sound is on. Turn sound off">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="spk" d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path class="wav" d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/><path class="off" d="M15.5 9.5l5 5M20.5 9.5l-5 5"/></svg>
+      <span id="soundLabel" class="sr">Sound on</span>
+    </button>
+    <button class="menu-btn" id="btnMenu" aria-expanded="false" aria-controls="siteNav"><span class="bars" aria-hidden="true"><i></i><i></i></span><span class="lbl">Menu</span></button>
+  </div>
+  <i class="scroll-bar" id="scrollBar" aria-hidden="true"></i>
+</header>
+
+<main id="main">
+<!-- 1 LANDING -->
+<section id="s-landing" class="scene active" aria-label="Landing">
+  <div class="bg" id="landBg"></div>
+  <h1 class="sr">Anushka Bhandari — Knitwear Design Portfolio 2026</h1>
+  <div class="l-ui">
+    <button class="btn enter" id="btnEnter"><span>Welcome</span></button>
+    <div class="l-tag" id="lTag">Make your next bet.</div>
+  </div>
+</section>
+
+<!-- 2 RED CARD -->
+<section id="s-card" class="scene" aria-label="Swipe the card">
+  <div id="cardStage">
+    <div id="cardShadow"></div>
+    <div class="reader" id="reader" aria-hidden="true"><div class="rd-back"></div></div>
+    <div id="cardRig">
+    <div id="card" role="button" tabindex="0" aria-label="Swipe the red card through the reader. Keyboard: hold Space to swipe.">
+      <div class="cthick" style="transform:translateZ(0.75px)"></div><div class="cthick" style="transform:translateZ(0.0px)"></div>
+      <div class="cthick" style="transform:translateZ(-0.75px)"></div><div class="cthick" style="transform:translateZ(-1.5px)"></div>
+      <div class="cf front"><div class="cc">
+        <span class="cc-brand">Make your next bet<small>Players club</small></span>
+        <span class="cc-suit">J<b>♥</b></span>
+        <span class="cc-chip"><i></i></span>
+        <span class="cc-wave"></span>
+        <span class="cc-num">0426 2026 5225 JACK</span>
+        <span class="cc-valid"><small>Member<br>since</small>2026</span>
+        <span class="cc-name">Anushka Bhandari</span>
+        <span class="cc-holo"></span>
+        <span class="cc-stripe"></span>
+        <span class="cc-sheen"></span>
+      </div></div>
+      <div class="cf back"><div class="cb">
+        <span class="cb-stripe"></span><span class="cb-chip"><i></i></span>
+        <span class="cb-idx">J<b>♥</b></span>
+        <span class="cb-head"><img src="img/ui/h_meet.png" alt="Meet"><img src="img/ui/h_jack.png" alt="Jack"></span>
+        <img class="cb-name" src="img/ui/h_name.png" alt="Anushka Bhandari">
+        <span class="cb-line">Knitwear designer · 2026</span>
+        <img class="cb-ph" src="img/ui/jack.webp" alt="">
+      </div></div>
+    </div>
+    </div>
+    <div class="rd-front" id="rdFront">
+      <div class="rd-slot"></div>
+      <div class="rd-panel">
+        <div class="rd-lcd" id="rdLcd" role="status" aria-live="assertive">SWIPE CARD</div>
+        <div class="rd-leds"><i class="red"></i><i class="grn"></i></div>
+      </div>
+      <div class="rd-guide" id="rdGuide"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+  <div class="c-hint"><span id="cHint">Drag the card through the reader</span><div class="arr"><i></i><i></i><i></i></div></div>
+  <button class="btn ghost sm" id="btnFlip" hidden>Skip the reader →</button>
+</section>
+
+<!-- 3 ABOUT -->
+<section id="s-about" class="scene" aria-label="Meet Jack" data-scroller tabindex="-1">
+  <div class="ab-red"><span data-parallax=".3" data-parallax-axis="x" data-parallax-origin="top">Make your next best bet</span><span data-parallax="-.3" data-parallax-axis="x" data-parallax-origin="top">Swipe to hire</span></div>
+  <div class="ab-dark"></div>
+  <div class="ab-wrap">
+    <div class="ab-head"><span class="dot" data-parallax=".16" data-parallax-origin="top"></span><h2 class="t" data-parallax=".06" data-parallax-origin="top"><img src="img/ui/h_meet.png" alt="Meet"><img src="img/ui/h_jack.png" alt="Jack"></h2><span class="dot" data-parallax="-.1" data-parallax-origin="top"></span></div>
+    <div class="ab-grid">
+      <div class="ab-ph"><span class="simchip"></span><img src="img/ui/jack.webp" alt="Anushka Bhandari holding two fans of playing cards" data-parallax=".1" data-parallax-origin="top"></div>
+      <div class="ab-col">
+        <img class="nm" src="img/ui/h_name.png" alt="Anushka Bhandari">
+        <p>A Knitwear Design student at NIFT Kannur with a CGPA of 8.9, I have strong interest in developing ideas through <span class="hl">design, styling, and visual storytelling.</span> Beyond academics, I actively participate in events such as <span class="hl">Converge (Pan-NIFT), Spectrum (interdepartmental), fashion shows, sports, nukkad natak and cultural activities,</span> where I collaborate with diverse creative teams and have gained recognition on these competitive platforms. Being the <span class="hl">Vice President</span> of the Cultural Club (formerly <span class="hl">Treasurer</span>), I lead event planning, team coordination, and budget management, with a strong focus on organisational efficiency and team leadership. Driven to grow in environments that value strong concepts, experimentation, and collaborative creativity, I seek creative opportunities to deepen my industry experience, and refine both my design perspective and technical craft.</p>
+        <h3 style="margin-top:18px"><img src="img/ui/h_software.png" alt="Software"></h3>
+        <img class="ab-icons" src="img/ui/icons.png" alt="Adobe Illustrator, CorelDRAW, Photoshop, InDesign" loading="lazy">
+      </div>
+      <div class="ab-col ab-sep">
+        <h3><img src="img/ui/h_exp.png" alt="Experiences"></h3>
+        <div class="it"><span class="r">LA PAZ — FASHION DESIGN INTERN</span><p>Summer Internship (June–July 2026)<br>Contributed in design research, silhouette and motif exploration and print for SS27.</p></div>
+        <div class="it"><span class="r">STYLEUNION — FASHION DESIGN INTERN</span><p>Summer Internship (July 2024)<br>Contributed in the design team with trend research, styling coordination, creative ideation, and sourcing.</p></div>
+        <div class="it"><span class="r">POLKA DOTS STYLIST EDIT</span><p>Volunteering / Assisted stylist (October 2022)<br>Assisted in fashion event coordination and backstage styling support for 10+ models.</p></div>
+        <div class="it"><span class="r">SECOND HAND JAWANI — POP-UP THRIFT SHOP</span><p>Since 2024 — Ongoing<br>Plan and execute pop-up thrift shops multiple times: curate inventory, manage visual merchandising and pricing, handle customer interactions, and analyse trends and consumer behaviour.</p></div>
+      </div>
+      <div class="ab-col ab-sep">
+        <h3><img src="img/ui/h_edu.png" alt="Education"></h3>
+        <div class="it"><span class="r">BACHELORS DEGREE IN DESIGN — KNITWEAR DESIGN (PURSUING)</span><p>National Institute of Fashion Technology, Kannur, Kerala.</p></div>
+        <div class="it"><span class="r">SCHOOL &amp; JR. COLLEGE</span><p>Prahladrai Dalmia Lions College, Malad (W), Mumbai — HSC<br><br>Rustomjee International School &amp; Junior College, Dahisar (W), Mumbai — SSC</p></div>
+        <h3 style="margin-top:26px"><img src="img/ui/h_soft.png" alt="Soft skills"></h3>
+        <ul><li>Leadership</li><li>Communication</li><li>Collaboration</li><li>Teamwork</li><li>Adaptability</li><li>Time Management</li></ul>
+      </div>
+      <div class="ab-col ab-sep">
+        <h3 class="tall"><img src="img/ui/h_tech.png" alt="Technical skills"></h3>
+        <ul><li>Garment construction</li><li>Pattern making</li><li>Hand knitting</li><li>Hand flat knitting</li><li>Draping</li><li>Fashion illustration</li><li>Layouting</li><li>Styling</li><li>Embroidery</li></ul>
+        <h3 style="margin-top:26px"><img src="img/ui/h_lang.png" alt="Language"></h3>
+        <p>English | Hindi | Marathi | Tulu</p>
+        <div class="ab-qr" data-parallax="-.05"><div class="qrbox"><canvas class="qr" aria-label="QR code for Behance portfolio"></canvas></div><span class="qrlab">SCAN THE QR FOR BEHANCE</span></div>
+      </div>
+    </div>
+    <div class="ab-cta">
+      <button class="btn go" id="btnToTable">Place your bets →</button>
+    </div>
+  </div>
+</section>
+
+<!-- 4 ROULETTE TABLE -->
+<section id="s-table" class="scene" aria-label="Roulette table">
+  <div class="felt"></div>
+  <div class="t-lay">
+    <div class="wheel-wrap" id="wheelWrap">
+      <canvas id="wheel" aria-label="Roulette wheel"></canvas>
+      <svg id="pointer" viewBox="0 0 26 40"><defs><linearGradient id="gp" x1="0" x2="1"><stop offset="0" stop-color="#f6dc8e"/><stop offset=".5" stop-color="#b8892f"/><stop offset="1" stop-color="#f6dc8e"/></linearGradient></defs><path d="M13 40 L1 6 Q13 -2 25 6 Z" fill="url(#gp)" stroke="#6b4a12" stroke-width="1"/><circle cx="13" cy="10" r="3" fill="#7d0d12"/></svg>
+      <h2 class="bet-type" aria-label="Place your bets"><span class="disp bt1" aria-hidden="true">Place</span><span class="disp bt2" aria-hidden="true">your</span><span class="disp bt3" aria-hidden="true">bets</span></h2>
+      <div id="result" role="status"><img alt=""><div><b></b><small></small></div></div>
+    </div>
+    <div class="bet" id="betPanel">
+      <div class="stake" id="stake"><span>Stake on the table</span><b id="stakeVal">000</b><small id="stakeNote">No chips down yet</small></div>
+      <div class="mode">
+        <button id="modeSelf" class="sel"><span class="l">A</span>Place the coins yourself<small>Drag a coin onto the project you want to explore.</small></button>
+        <button id="modeDealer"><span class="l">B</span>Ask the dealer<small>The dealer places the coins for you, one by one.</small></button>
+      </div>
+      <div class="zones" id="zones"></div>
+      <div class="rack" id="rack"></div>
+      <div class="acts">
+        <button class="btn ghost sm" id="btnClear">Clear table</button>
+        <button class="btn spin" id="btnSpin">Spin the wheel</button>
+      </div>
+      <p id="hint"></p>
+    </div>
+  </div>
+  <div id="dealer" aria-hidden="true">
+    <svg viewBox="0 0 210 430">
+      <defs>
+        <linearGradient id="sl" x1="0" x2="1"><stop offset="0" stop-color="#0c0c10"/><stop offset=".5" stop-color="#25252c"/><stop offset="1" stop-color="#0a0a0d"/></linearGradient>
+        <linearGradient id="sk" gradientUnits="userSpaceOnUse" x1="10" y1="0" x2="106" y2="0"><stop offset="0" stop-color="#a9704f"/><stop offset=".35" stop-color="#d59a75"/><stop offset=".7" stop-color="#c88b66"/><stop offset="1" stop-color="#98613f"/></linearGradient>
+        <radialGradient id="skb" gradientUnits="userSpaceOnUse" cx="58" cy="296" r="62"><stop offset="0" stop-color="#dba17b"/><stop offset=".7" stop-color="#c58863"/><stop offset="1" stop-color="#9c6443"/></radialGradient>
+        <filter id="hb" x="-50%" y="-200%" width="200%" height="500%"><feGaussianBlur stdDeviation="6"/></filter>
+      </defs>
+      <ellipse class="h-shadow" cx="66" cy="406" rx="46" ry="9" fill="#000" opacity=".34" filter="url(#hb)"/>
+      <path d="M38 -1400 L92 -1400 L98 238 L32 238 Z" fill="url(#sl)"/>
+      <path d="M44 0 L46 238" stroke="#d9b25a" stroke-width="1" opacity=".5"/><path d="M86 0 L84 238" stroke="#d9b25a" stroke-width="1" opacity=".5"/>
+      <g class="h-hand">
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <g class="h-fingers">
+            <g class="f4"><path d="M92 334 L99 352 L100 367" stroke="#7a4a33" stroke-width="13.9"/><path d="M92 334 L99 352 L100 367" stroke="url(#sk)" stroke-width="11.5"/></g>
+            <g class="f3"><path d="M80 340 L87 363 L88 380" stroke="#7a4a33" stroke-width="15.9"/><path d="M80 340 L87 363 L88 380" stroke="url(#sk)" stroke-width="13.5"/></g>
+            <g class="f2"><path d="M65 342 L71 368 L74 389" stroke="#7a4a33" stroke-width="16.9"/><path d="M65 342 L71 368 L74 389" stroke="url(#sk)" stroke-width="14.5"/></g>
+          </g>
+        </g>
+        <path d="M37 266 L93 266 Q105 300 103 328 Q101 346 84 349 L46 349 Q27 346 27 324 Q27 296 37 266 Z" fill="url(#skb)" stroke="#7a4a33" stroke-width="1.2"/>
+        <path d="M44 300 Q52 322 50 340 M62 298 Q66 320 66 340 M79 300 Q81 320 81 338" stroke="#8a5638" stroke-width="1" opacity=".35" fill="none"/>
+        <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <g class="h-index"><g class="f1"><path d="M49 340 L53 367 L60 391" stroke="#7a4a33" stroke-width="16.9"/><path d="M49 340 L53 367 L60 391" stroke="url(#sk)" stroke-width="14.5"/></g><path d="M47 366 L59 364 M50 380 L62 377" stroke="#7a4a33" stroke-width="1" opacity=".45"/><ellipse cx="60.500" cy="391" rx="4.6" ry="5.6" transform="rotate(-14 60.500 391)" fill="#f1d3c2" stroke="#b98a72" stroke-width=".8"/></g>
+          <g class="h-thumb"><g class="f0"><path d="M33 316 L15 343 L33 371 L54 391" stroke="#7a4a33" stroke-width="18.4"/><path d="M33 316 L15 343 L33 371 L54 391" stroke="url(#sk)" stroke-width="16"/></g><path d="M9 344 L22 342 M27 373 L39 366" stroke="#7a4a33" stroke-width="1" opacity=".45"/><ellipse cx="52" cy="389" rx="5" ry="6.200" transform="rotate(44 52 389)" fill="#f1d3c2" stroke="#b98a72" stroke-width=".8"/></g>
+          <path d="M66 366 L77 364 M82 362 L92 359 M94 351 L103 348" stroke="#7a4a33" stroke-width="1" opacity=".4"/>
+        </g>
+        <rect x="28" y="234" width="74" height="36" rx="5" fill="#fbf7ee" stroke="#cfc6b3"/>
+        <path d="M28 262 H102" stroke="#e3dccb" stroke-width="1"/>
+        <circle cx="95" cy="252" r="5" fill="#c01e25" stroke="#d9b25a" stroke-width="2"/>
+      </g>
+    </svg>
+  </div>
+  <div class="dealer-tag" id="dealerTag">The dealer is placing your coins</div>
+</section>
+
+<!-- 5 PROJECT — a scroll-driven stacked deck of boards (js/deck.js) -->
+<section id="s-viewer" class="scene" aria-label="Project boards" data-scroller tabindex="-1">
+  <div class="deck" id="deck">
+    <div class="deck-stage" id="deckStage">
+      <div class="deck-ghost" aria-hidden="true"><span id="deckGhost" data-parallax="-.14" data-parallax-axis="x" data-parallax-origin="top" data-parallax-max="1400"></span></div>
+      <div class="deck-top" id="deckTop">
+        <a class="pill back-link" href="#work"><span aria-hidden="true">←</span> Back to the table</a>
+        <div class="deck-switch">
+          <nav id="deckSwitch" class="chipnav" aria-label="Switch project"></nav>
+          <button class="pill" id="btnZoom" aria-label="Zoom into this board"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M10.5 8v5M8 10.5h5"/></svg><span>Zoom</span></button>
+        </div>
+      </div>
+      <div class="deck-cards" id="deckCards"></div>
+      <div class="deck-cap" id="deckCap">
+        <div class="v-title"><img id="vChip" alt=""><div><h2 id="vTitle"></h2><p id="vSub"></p></div></div>
+        <div class="deck-hint" id="deckHint"><span>Scroll to deal the next board</span><i aria-hidden="true"></i></div>
+        <div class="deck-meta">
+          <div class="deck-pips" id="deckPips"></div>
+          <div class="deck-count" aria-live="polite"><b id="deckNow">01</b><span>/ <span id="deckAll">08</span></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="deck-end" id="deckEnd">
+    <img class="de-chip a" src="img/ui/chip4.webp" alt="" aria-hidden="true" data-parallax="-.2" data-parallax-max="90">
+    <img class="de-chip b" src="img/ui/chip1.webp" alt="" aria-hidden="true" data-parallax=".14" data-parallax-max="70">
+    <h3 class="disp">Deal another hand</h3>
+    <a class="de-next" id="deNext" href="#work">
+      <img id="deChip" alt="">
+      <span><small>Next project</small><b id="deTitle"></b><em id="deSub"></em></span>
+      <i aria-hidden="true">→</i>
+    </a>
+    <div class="de-acts">
+      <button class="btn" id="btnFinish">Game over →</button>
+    </div>
+  </div>
+</section>
+
+<!-- 6 GAME OVER -->
+<section id="s-over" class="scene" aria-label="Game over">
+  <div class="bg" id="overBg"></div>
+  <h2 class="sr">Game over. Or is it?</h2>
+  <div class="o-burst" id="oBurst" aria-hidden="true"></div>
+  <div class="o-card" id="oCard">
+    <div class="o-stamp" id="oStamp" aria-hidden="true"></div>
+    <h3 id="oTitle"></h3>
+    <p class="o-line" id="oLine"></p>
+    <div class="o-chips" id="oChips"></div>
+    <dl class="o-stats">
+      <div><dt>Projects seen</dt><dd id="oSeen">0 / 5</dd></div>
+      <div><dt>Spins</dt><dd id="oSpins">0</dd></div>
+      <div><dt>Chips won</dt><dd id="oWon">0</dd></div>
+    </dl>
+    <div class="o-acts">
+      <button class="btn" id="btnCash">Cash out · contact me →</button>
+      <a class="btn ghost" id="oMissed" href="#work">See what you missed</a>
+      <button class="btn ghost" id="btnAgain2">Play again ↺</button>
+    </div>
+  </div>
+
+</section>
+
+<!-- 7 CASH OUT -->
+<section id="s-cash" class="scene" aria-label="Cash out and contact" data-scroller tabindex="-1">
+  <div class="bg" data-parallax=".14" data-parallax-origin="top" data-parallax-max="90"></div>
+  <div class="cash-in" id="cashIn">
+    <div class="printer" id="printer"><span class="brand">Cash-out</span><span class="led"></span><span class="blade" aria-hidden="true"></span></div>
+    <div class="out" id="out">
+      <div class="tkt" id="tkt">
+        <div class="tkt-strip"></div>
+        <div class="tkt-body" id="tktBody">
+          <div class="tk-suits" aria-hidden="true">♠ ♥ ♣ ♦ ♠ ♥ ♣ ♦ ♠ ♥ ♣ ♦ ♠</div>
+          <div class="tk-h"><div class="a">Cash-out voucher</div><div class="b">Anushka Bhandari · Knitwear Designer</div></div>
+          <div class="tk-row"><span>Ticket</span><span>No. 0426-JACK</span></div>
+          <div class="tk-row"><span>Player</span><span>Jack of all trades</span></div>
+          <div class="tk-row"><span>Payout</span><span>1 knitwear designer</span></div>
+          <div class="tk-row"><span>Issued by</span><span>NIFT Kannur · 2026</span></div>
+          <div class="tk-sep"></div>
+          <div class="tk-lab">Phone</div>
+          <div class="tk-val"><a href="tel:+918779676887">+91 87796 76887</a><button class="cp" data-copy="+91 87796 76887">Copy</button></div>
+          <div class="tk-lab">Email</div>
+          <div class="tk-val"><a href="mailto:anushka.bhandariv28@gmail.com" id="mailLink">anushka.bhandariv28@gmail.com</a><button class="cp" data-copy="anushka.bhandariv28@gmail.com">Copy</button></div>
+          <div class="tk-lab">Behance</div>
+          <div class="tk-val"><a href="https://www.behance.net/anushkabhandarii" target="_blank" rel="noopener">behance.net/anushkabhandarii ↗</a></div>
+          <a class="tk-qr" href="https://www.behance.net/anushkabhandarii" target="_blank" rel="noopener" aria-label="Open Behance portfolio"><div class="qrbox"><canvas class="qr"></canvas></div><p>Scan it or tap it<br>to open Behance</p></a>
+          <div class="tk-sep"></div>
+          <div class="tk-hire"><a class="btn js-hire" id="hireBtn" href="mailto:anushka.bhandariv28@gmail.com?subject=Let%27s%20work%20together">Hire me</a></div>
+          <p class="tk-thanks">Thank you for playing.</p>
+          <div class="tk-seal" aria-hidden="true">Paid<br>in full</div>
+          <div class="barcode" aria-hidden="true"></div>
+          <div class="tk-f">No bluffing here</div>
+        </div>
+      </div>
+    </div>
+    <div class="tear-hint" id="tearHint">Pull the ticket steadily to cut it<span>↓</span></div>
+    <p class="quote" data-parallax="-.08">NO BLUFFING HERE.<br>THE ODDS? DESIGNED IN MY FAVOUR.</p>
+  </div>
+</section>
+</main>
+
+<!-- SITE FOOTER — a single element; app.js mounts it at the end of the About, Project and Contact scenes -->
+<footer id="siteFoot" class="site-foot">
+  <div class="sf-band"><span data-parallax="-.2" data-parallax-axis="x" data-parallax-max="40">The house always wins</span><span data-parallax=".2" data-parallax-axis="x" data-parallax-max="40">…or does it?</span></div>
+  <div class="sf-main">
+    <div class="sf-pit" id="pit" aria-hidden="true"></div>
+    <div class="sf-cta">
+      <h2 class="disp" data-parallax="-.05" data-parallax-max="40">Make your<br>next bet.</h2>
+      <p class="sf-lede">Looking for creative opportunities in knitwear, print and styling. One email is all it takes to place the winning bet.</p>
+      <div class="sf-acts">
+        <a class="btn" href="#contact">Hire me →</a>
+      </div>
+    </div>
+    <nav class="sf-col" aria-label="Footer">
+      <h3>Navigate</h3>
+      <a href="#home"><i>01</i>Home</a>
+      <a href="#about"><i>02</i>About</a>
+      <a href="#work"><i>03</i>Work</a>
+      <a href="#contact"><i>04</i>Contact</a>
+    </nav>
+    <nav class="sf-col" aria-label="Projects">
+      <h3>Projects</h3>
+      <div id="footProjects"></div>
+    </nav>
+    <div class="sf-col">
+      <h3>Contact</h3>
+      <a href="tel:+918779676887" data-copy="+91 87796 76887" title="Call — the number is also copied when you click">+91 87796 76887</a>
+      <a class="js-hire" href="mailto:anushka.bhandariv28@gmail.com" title="Email — the address is also copied when you click">anushka.bhandariv28@gmail.com</a>
+      <a href="https://www.behance.net/anushkabhandarii" target="_blank" rel="noopener">Behance ↗</a>
+      <p>National Institute of Fashion Technology<br>Kannur, Kerala</p>
+    </div>
+  </div>
+  <div class="sf-base">
+    <span>© 2026 Anushka Bhandari · Knitwear Design Portfolio</span>
+    <button id="btnAgain">Play again ↺</button>
+    <button id="btnTop">Back to top ↑</button>
+  </div>
+</footer>
+
+<!-- BOARD ZOOM — the original pan / zoom / full-screen viewer, opened from the deck -->
+<div id="inspect" class="inspect" role="dialog" aria-modal="true" aria-label="Board zoom" hidden>
+  <div class="v-top">
+    <div class="v-title"><img id="iChip" alt=""><div><h2 id="iTitle"></h2><p id="iSub"></p></div></div>
+    <div class="v-tools">
+      <button class="ib" id="vOut" aria-label="Zoom out">−</button>
+      <button class="ib" id="vIn" aria-label="Zoom in">+</button>
+      <button class="ib" id="vReset" aria-label="Reset zoom"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      <button class="ib" id="vFs" aria-label="Full screen"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="1"/><path d="M8 9h8v6H8z"/></svg></button>
+      <button class="ib" id="vBack" aria-label="Close zoom and return to the deck">✕</button>
+    </div>
+  </div>
+  <div id="stage"><img id="board" alt="" draggable="false">
+    <button class="vnav p" id="vPrev" aria-label="Previous board">‹</button><button class="vnav n" id="vNext" aria-label="Next board">›</button>
+    <div class="zoomlab" id="zoomLab">100%</div>
+    <button class="ib" id="vexit" aria-label="Exit full screen">✕</button>
+  </div>
+  <div class="v-bot"><div class="thumbs" id="thumbs"></div><span class="v-count" id="vCount"></span></div>
+</div>
+
+<div id="curtain"></div>
+<div id="toast" role="status"></div>
+<script src="js/audio.js"></script>
+<script src="js/parallax.js"></script>
+<script src="js/deck.js"></script>
+<script src="js/coins.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

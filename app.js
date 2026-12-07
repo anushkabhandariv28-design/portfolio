@@ -30,7 +30,7 @@ const PROJ = [
   { id: 5, zone: 'Advance Knitting', zsub: 'Computerised knitting', title: 'Out of Scale', sub: 'Advance knitting · Computerised knitting', pages: [37, 38, 39, 40, 41, 42] },
 ];
 const pad = n => String(n).padStart(2, '0');
-const big = p => `img/boards/b${pad(p)}.webp`, small = p => `img/boards/s${pad(p)}.webp`, chipImg = n => `img/ui/chip${n}.webp`;
+const big = p => `b${pad(p)}.webp`, small = p => `s${pad(p)}.webp`, chipImg = n => `chip${n}.webp`;
 const visited = new Set();
 const DENOM = [0, 5, 10, 50, 100, 500]; // face value printed on each chip
 const G = { spins: 0, won: 0 };          // the running game, shown on the game-over card

@@ -98,7 +98,7 @@ img{display:block;max-width:100%}
 
 /* LANDING */
 #s-landing{background:#0b2a1c}
-#s-landing .bg{position:absolute;inset:-3%;background:url(../img/ui/cover.webp) center/cover no-repeat;will-change:transform}
+#s-landing .bg{position:absolute;inset:-3%;background:url(cover.webp) center/cover no-repeat;will-change:transform}
 #s-landing::after{content:"";position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(0,0,0,.45));pointer-events:none}
 .l-ui{position:absolute;left:0;right:0;bottom:7vh;display:flex;flex-direction:column;align-items:center;gap:14px;z-index:2;text-align:center}
 .l-tag{font:700 11px var(--sans);letter-spacing:.38em;text-transform:uppercase;color:#f6e9a8;text-shadow:0 1px 6px #000}
@@ -225,7 +225,7 @@ img{display:block;max-width:100%}
 .dealer-tag{position:absolute;left:50%;top:12px;transform:translateX(-50%);z-index:5;font:700 10px var(--sans);letter-spacing:.3em;text-transform:uppercase;color:#f6e9a8;opacity:0;transition:.4s;pointer-events:none}
 .dealer-tag.on{opacity:.9}
 
-/* PROJECT — stacked deck of boards (geometry and motion live in js/deck.js) */
+/* PROJECT — stacked deck of boards (geometry and motion live in deck.js) */
 #s-viewer{background:#0c0a0b;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
 .deck{position:relative}
 .deck-stage{position:sticky;top:0;height:100vh;overflow:hidden;background:radial-gradient(70% 60% at 50% 60%,#2b2022 0,#151112 58%,#0c0a0b 100%)}
@@ -310,7 +310,7 @@ img{display:block;max-width:100%}
 
 /* GAME OVER */
 #s-over{background:#08140e}
-#s-over .bg{position:absolute;inset:-3%;background:url(../img/ui/gameover.webp) center/cover no-repeat;transition:transform .25s ease-out;transform:scale(1.06)}
+#s-over .bg{position:absolute;inset:-3%;background:url(gameover.webp) center/cover no-repeat;transition:transform .25s ease-out;transform:scale(1.06)}
 #s-over.active .bg{animation:gozoom 2.4s ease-out forwards}
 @keyframes gozoom{from{filter:brightness(.2)}to{filter:brightness(1)}}
 #s-over::after{content:"";position:absolute;inset:0;background:radial-gradient(110% 90% at 50% 50%,transparent 50%,rgba(0,0,0,.5));pointer-events:none}
@@ -320,7 +320,7 @@ img{display:block;max-width:100%}
 
 /* CASH OUT */
 #s-cash{background:#d92a55;overflow-y:auto;overflow-x:hidden}
-#s-cash .bg{position:fixed;inset:calc(var(--hdr) - 90px) 0 0 0;background:url(../img/ui/pink.webp) center/cover no-repeat;filter:saturate(1.05);will-change:transform}
+#s-cash .bg{position:fixed;inset:calc(var(--hdr) - 90px) 0 0 0;background:url(pink.webp) center/cover no-repeat;filter:saturate(1.05);will-change:transform}
 .cash-in{position:relative;min-height:100%;display:flex;flex-direction:column;align-items:center;padding:44px 16px clamp(50px,8vw,90px)}
 .printer{position:relative;width:min(470px,94vw);height:58px;border-radius:14px 14px 6px 6px;background:linear-gradient(#2b2b30,#101014);box-shadow:0 14px 26px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.18);z-index:4;flex:none}
 .printer::before{content:"";position:absolute;left:5%;right:5%;bottom:10px;height:9px;border-radius:5px;background:#000;box-shadow:inset 0 2px 4px rgba(0,0,0,.9),0 1px 0 rgba(255,255,255,.12)}
@@ -804,7 +804,7 @@ a,button,.btn,[role=button],.zone .zopen,.deck-pips button,summary{cursor:url("d
 .sf-main{padding-bottom:clamp(120px,12vw,170px)}
 
 /* phones and small tablets get a lighter copy of the two full-screen artworks (still above their screen resolution) */
-@media (max-width:820px){#s-landing .bg{background-image:url(../img/ui/cover-m.webp)}#s-over .bg{background-image:url(../img/ui/gameover-m.webp)}}
+@media (max-width:820px){#s-landing .bg{background-image:url(cover-m.webp)}#s-over .bg{background-image:url(gameover-m.webp)}}
 
 /* Meet Jack card back: larger heading set on two lines, bigger photo, nothing drawn over the card */
 #s-card.done .c-hint{opacity:0;transition:opacity .3s}

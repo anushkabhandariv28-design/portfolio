@@ -169,7 +169,7 @@ const Snd = (() => {
       if (!on || !ctx) return;
       const speak = () => { try { const u = new SpeechSynthesisUtterance('Place your bets.'); u.pitch = 0.3; u.rate = 0.75; u.volume = 1; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} };
       if (!voiceOk) return speak();
-      if (!voiceEl) { voiceEl = new Audio('audio/place-your-bets.mp3'); voiceEl.preload = 'auto'; voiceEl.addEventListener('error', () => { voiceOk = false; }); }
+      if (!voiceEl) { voiceEl = new Audio('place-your-bets.mp3'); voiceEl.preload = 'auto'; voiceEl.addEventListener('error', () => { voiceOk = false; }); }
       try { voiceEl.currentTime = 0; voiceEl.volume = 1; const pr = voiceEl.play(); pr && pr.catch(() => { if (!voiceOk) speak(); }); } catch (e) { speak(); }
     },
     // interface: hover tick, page wipe, menu, a hand of boards being squared up, zoom
@@ -182,7 +182,7 @@ const Snd = (() => {
     // start screen: the recorded greeting (audio/welcome.mp3). Called from the Welcome button's click.
     welcome() { // spoken once per visit, on the first press of Welcome; never again after that
       if (!on || api._said) return; api._said = true;
-      if (!api._w) { api._w = new Audio('audio/welcome.mp3'); api._w.preload = 'auto'; }
+      if (!api._w) { api._w = new Audio('welcome.mp3'); api._w.preload = 'auto'; }
       try { api._w.currentTime = 0; const pr = api._w.play(); pr && pr.catch(() => {}); } catch (e) {}
     },
     // ticket cutter: the motor runs the blade across, then the heavy clunk of the cut
